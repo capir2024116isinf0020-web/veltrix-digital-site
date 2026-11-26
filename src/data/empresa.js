@@ -58,7 +58,7 @@ export const empresa = {
       descricao: "Robison Willian é desenvolvedor Front-End, apaixonado por tecnologia e design."
     },
     {
-      nome: "Flávio Agusto",
+      nome: "Flávio Augusto",
       cargo: "Desenvolvedor Back-End",
       foto: "/images/Flavio.png",
       alt: "Foto de Flávio",
