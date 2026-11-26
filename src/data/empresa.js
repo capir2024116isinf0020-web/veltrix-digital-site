@@ -63,6 +63,14 @@ export const empresa = {
       foto: "/images/Flavio.png",
       alt: "Foto de Flávio",
       descricao: "Flávio Augusto, conhecido como Caça-Rato, trocou os gramados pelo mundo da tecnologia."
-    }
+    },
+  
+  {
+      nome: "Neymar Junior",
+      cargo: "Diretor de Marketing e Criatividade.",
+      foto: "/images/neymar.png",
+      alt: "Foto de Neymar",
+      descricao: "Responsável por fortalecer a imagem da VELTRIX DIGITAL, desenvolver estratégias de marketing, divulgar os projetos da empresa e contribuir com ideias criativas para atrair novos clientes."
+  }
   ]
 };
