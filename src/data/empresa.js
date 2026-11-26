@@ -46,22 +46,22 @@ export const empresa = {
     {
       nome: "Elielson Melo",
       cargo: "CEO e Desenvolvedor Full Stack ",
-      foto: "/images/elielson.jpg",
+      foto: "/images/Elielson.png",
       alt: "Foto de Elielson Melo",
       descricao: "Elielson Melo é desenvolvedor Full Stack e CEO da Veltrix Digital. Movido pela criatividade e pelo desejo de transformar ideias em realidade."
     },
     {
       nome: "Robison Willian",
       cargo: "Desenvolvedor Front-End",
-      foto: "/images/robison.jpg",
+      foto: "/images/Robison.jpg",
       alt: "Foto de Robison Willian",
       descricao: "Robison Willian é desenvolvedor Front-End, apaixonado por tecnologia e design."
     },
     {
       nome: "Flávio Agusto",
-      cargo: "Especialista em Bancos de Dados",
-      foto: "/images/amy.jpg",
-      alt: "Foto de Amy Farrah Fowler",
+      cargo: "Desenvolvedor Back-End",
+      foto: "/images/Flavio.png",
+      alt: "Foto de Flávio",
       descricao: "Flávio Augusto, conhecido como Caça-Rato, trocou os gramados pelo mundo da tecnologia."
     }
   ]
