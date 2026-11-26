@@ -1,4 +1,4 @@
-# TED System
+# Veltrix Digital
 
 > Tecnologia que evolui com o seu negócio.
 
@@ -8,10 +8,11 @@ empreendedores a crescer, organizar seus processos e alcançar seus objetivos po
 tecnologia.
 
 ## Localização
-- **Endereço:** Rua Geronimo Bezerra, 250, Sala 12
+- **Endereço:** Rua Em Frente da Minha Casa, 250, Sala 67
 - **Local:** Floresta, Piripiri, PI - CEP 64260-000
 
 ## Equipe
 - **Elielson Melo** — CEO e Desenvolvedor Full Stack
 - **Robison Willian** — Desenvolvedor Front-End
 - **Flávio Augusto** — Desenvolvedor Back-End
+- **Neymar Junior**  — Diretor de Marketing e Criatividade.
