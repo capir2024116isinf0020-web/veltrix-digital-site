@@ -1,9 +1,9 @@
 /* src/styles/global.css */
 :root {
   /* Paleta de Cores baseada no Logo */
-  --cor-primaria: #346092; /* Quase preto */
-  --cor-secundaria: lch(71.67% 43.72 250.41); /* Azul escuro do degradê (links e botões) */
-  --cor-destaque: #0a9dff; /* Azul claro do degradê (decorativo) */
+  --cor-primaria: #0077ff; 
+  --cor-secundaria: lch(56.59% 42.14 257.71); 
+  --cor-destaque: #0a9dff; 
   --cor-fundo: #ffffff;
   --cor-fundo-alt: #f8fafc;
   --cor-texto: #334155;
@@ -13,7 +13,7 @@
   --cor-borda: #000000;
   
   /* Variável para o Hero */
-  --cor-hero-fim: #006eff;
+  --cor-hero-fim: #010622;
 
   /* Degradês Globais */
   --degrade-marca: linear-gradient(
