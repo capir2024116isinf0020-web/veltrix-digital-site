@@ -8,8 +8,16 @@ import { empresa } from '../data/empresa.js';
 	titulo="Fale Conosco" 
 	descricao={`Entre em contato com a ${empresa.nome}.`}
 >
+<div class="fachada-contato">
+
+</div>
 	<section class="secao">
 		<div class="container">
+			<img
+      			src="/images/fachadanovoo.png"
+    		    alt="Fachada da Veltrix Digital"
+				style="width: 100%;border-radius:2%"
+    		/>
 			<div class="cabecalho-secao">
 				<h1>Fale Conosco</h1>
 				<p>Deseja construir uma solução de software sob medida para o seu negócio? Entre em contato com a {empresa.nome}!</p>
@@ -37,6 +45,17 @@ import { empresa } from '../data/empresa.js';
 </LayoutBase>
 
 <style>
+   	.fachada-contato {
+    margin-bottom: 2rem;
+}
+
+.fachada-contato img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
 	.cabecalho-secao {
 		margin-bottom: 3rem;
 	}
