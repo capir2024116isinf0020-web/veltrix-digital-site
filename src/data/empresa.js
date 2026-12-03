@@ -10,11 +10,11 @@ export const empresa = {
   valores: [
     {
       titulo: "Inovação",
-      descricao: "buscar novas ideias e tecnologias."
+      descricao: "Buscar novas ideias e tecnologias."
     },
     {
       titulo: "Qualidade ",
-      descricao: "entregar soluções eficientes e bem desenvolvidas."
+      descricao: "Entregar soluções eficientes e bem desenvolvidas."
     },
     {
       titulo: "Criatividade",
@@ -22,11 +22,11 @@ export const empresa = {
     },
     {
       titulo: "Ética",
-      descricao: "trabalhar com responsabilidade e transparência."
+      descricao: "Trabalhar com responsabilidade e transparência."
     },
      {
       titulo: "Colaboração",
-      descricao: "valorizar o trabalho em equipe.."
+      descricao: "Valorizar o trabalho em equipe.."
     },
   ],
   publicoAlvo:
@@ -35,7 +35,7 @@ export const empresa = {
     email: "contato@veltrixdigital.com.br ",
     telefone: "(86) 99993-3769",
     endereco: {
-      logradouro: "Rua em frente da minha casa, 129",
+      logradouro: "Rua Geronimo Bezerra, 129",
       complemento: "Sala 67",
       bairro: "Floresta",
       cidadeEstado: "Piripiri, PI",
